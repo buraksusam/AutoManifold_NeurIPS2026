@@ -2,6 +2,8 @@
 
 Code for the NeurIPS 2026 paper **"AutoManifold: Agentic Design of Data Visualisation Algorithms via Manifold Embedding"**.
 
+**Paper (NeurIPS 2026):** [arXiv:2611.13710](https://arxiv.org/abs/2611.13710)
+
 AutoManifold is a multi-agent LLM framework that designs manifold-embedding
 algorithms for data visualisation, steered toward user-specified structural
 priorities. It characterises a dataset, analyses its embedding difficulty, and
